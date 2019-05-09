@@ -1,8 +1,7 @@
 # Excitation
-It is possible to set different kinds of excitation signals $s$ as
-$$ s[n] =  \cos(\frac{2 \pi (f_0 e^{beta t} - f_0)}{ beta})$$
-
+It is for now possible generate different kind of signals as a sine wave, a linear chirp and an exponential chirp as defined by the function
 ```python
+@staticmethod
 def set_excitation(SIGNAL_TYPE, A, t, *F):
     if SIGNAL_TYPE == 'Sine':
         signal = np.sin(2 * np.pi * F[0]* t)
