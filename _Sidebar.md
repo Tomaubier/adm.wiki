@@ -1,9 +1,4 @@
 ## [[Introduction|Introduction]]
-----------------------------------------------------------------------------
-## User Interface Explained
-### Excitation
-### Acquisition
-### Recorded Data
+
+## [[User Interface Explained|UI-explained]]
 ## [[Hardware set-up|Hardware set up]]
-### Arduino Nano
-### Turn Table
