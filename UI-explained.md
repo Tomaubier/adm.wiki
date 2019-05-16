@@ -14,7 +14,7 @@ def set_excitation(SIGNAL_TYPE, A, t, *F):
     return  A*signal
 ```
 # Acquisition
-Acquisition is a bit tricky right now because of the synchronization between the input signals and the output signals. It is not yet resolved and to avoid that problem, it is recommended that the input device has of a channel of reference.
+*Acquisition is a bit tricky right now because of the synchronization between the input signals and the output signals. It is not yet resolved and to avoid that problem, it is recommended that the input device has one channel of reference.*
 
 Selecting
 
