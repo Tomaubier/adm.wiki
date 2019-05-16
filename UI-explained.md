@@ -34,13 +34,17 @@ Here you can select the path for your measurement. Once selected, just apply *Se
 
 ## Measure settings
 
-At the end of each measure, the software will automatically generate a .wav output file with respect to the measure name and the angle of the measure as for example
-```python
-"0deg_MeasureName.wav" .
-```
+Now select your measure name and angle step for the rotation of the turn table
 
 <img src="pictures/measure setup.png">
 
+At the end of each measure, the software will automatically generate a .wav output file with respect to the measure name and the angle step of the measure as for example
+```python
+"0deg_MeasureName.wav" .
+```
+So choose carefully !
+
+
 Each of the .wav generated will contain as many channels as selected previously.
 
-## Start !
+## If you're all set, apply Start !
