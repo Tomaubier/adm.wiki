@@ -1,4 +1,4 @@
 # arduino
 
 
-<img src="pictures/ET250-3D Turntable TTL Remote Schematic.pdf">
+<img src="pictures/ET250-3D Turntable TTL Remote Schematic.png">
