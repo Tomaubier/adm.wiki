@@ -16,8 +16,15 @@ def set_excitation(SIGNAL_TYPE, A, t, *F):
 # Acquisition
 *Acquisition is a bit tricky right now because of the synchronization between the input signals and the output signals. It is not yet resolved and to avoid that problem, it is recommended that the input device has one channel of reference.*
 
-After selecting both the input and the output device for the measure and the number of channels, the time of acquisition is needed at the right of the screen as represented in the
-<img src="pictures/ScreenCapture.png">
+After starting the software you will first be presented with the detection of the turn table. A dialogue box will open telling you all the hardware is set up correctly. Then you will see the main window of the application with the audio settings, file settings and measure settings.
+
+## Audio settings
+selecting both the input and the output device for the measure and the number of channels, the time of acquisition is needed at the right of the screen as represented here
+
+<img src="pictures/audiosettings.png">
+
+You can then choose a signal of excitation as described above for a frequency band of your choice. Apply settings
+
 At the end of each measure, the software will automatically generate a .wav output file with respect to the measure name and the angle of the measure as for example
 ```python
 "0deg_MeasureName.wav" .
