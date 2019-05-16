@@ -16,10 +16,11 @@ def set_excitation(SIGNAL_TYPE, A, t, *F):
 # Acquisition
 *Acquisition is a bit tricky right now because of the synchronization between the input signals and the output signals. It is not yet resolved and to avoid that problem, it is recommended that the input device has one channel of reference.*
 
-Selecting
-
-
+After selecting both the input and the output device for the measure and the number of channels, the time of acquisition is needed at the right of the screen as represented in the
+<img src="pictures/ScreenCapture.png">
 At the end of each measure, the software will automatically generate a .wav output file with respect to the measure name and the angle of the measure as for example
 ```python
-0deg_MeasureName.wav
+"0deg_MeasureName.wav" .
 ```
+
+Each of the .wav generated will contain as many channels as selected previously.
