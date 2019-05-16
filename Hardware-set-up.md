@@ -1,4 +1,1 @@
-# arduino
-
-
-<img src="pictures/ET250-3D Turntable TTL Remote Schematic.png">
+# In <> code see the turntable_arduino_remote_control folder
