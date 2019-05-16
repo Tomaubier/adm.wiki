@@ -28,7 +28,7 @@ You can then choose a signal of excitation as described above for a frequency ba
 Apply settings and you can move on to the file settings.
 
 ## File settings
-Here you can select the path for your measurement. Once selected, just apply
+Here you can select the path for your measurement. Once selected, just apply *Set Path* and move on to the measure settings.
 
 <img src="pictures/filesettings.png">
 
@@ -39,7 +39,7 @@ At the end of each measure, the software will automatically generate a .wav outp
 "0deg_MeasureName.wav" .
 ```
 
-<img src="pictures/measuresettings.png">
+<img src="pictures/measure setup.png">
 
 Each of the .wav generated will contain as many channels as selected previously.
 
